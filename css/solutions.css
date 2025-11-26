@@ -42,3 +42,12 @@ input:focus {
     background-color: rgb(183, 183, 214);
     box-shadow: 10px 10px blue;
 }
+
+.progress-fill::after {
+
+    content: '65%';
+    position: absolute;
+    transform: translate(800%, -20%);
+    color: white;
+    font-size: small;
+}
