@@ -36,3 +36,9 @@ input:focus {
     border-color: blue;
     box-shadow: 10px 10px blue;
 }
+
+.save-btn:hover {
+    transform: translateY(2px);
+    background-color: rgb(183, 183, 214);
+    box-shadow: 10px 10px blue;
+}
