@@ -30,3 +30,9 @@
 .exercise-item:nth-child(even)::before {
     content: "⚡";
 }
+
+input:focus {
+    border: solid;
+    border-color: blue;
+    box-shadow: 10px 10px blue;
+}
