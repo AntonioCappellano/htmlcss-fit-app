@@ -12,3 +12,10 @@
     transform: translatey(5px);
     box-shadow: 0 0 20px;
 }
+
+.workout-plan:nth-child(3) {
+    border-left: solid;
+    border-left-color: orange;
+    width: auto;
+    background-image: linear-gradient(#FFF8BA);
+}
