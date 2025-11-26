@@ -4,7 +4,8 @@
 }
 
 .stats-grid:last-child {
-    background-image: linear-gradient(#7269C8)
+
+    background-image: linear-gradient(#7269C8);
 }
 
 
@@ -60,4 +61,21 @@ input:focus {
 .nav-item:first-child:visited {
     color: red;
 
+}
+
+.quote-box {
+    quotes: '"' '"' "'" "'";
+    position: relative
+}
+
+.quote-box::before {
+    position: absolute;
+    content: open-quote;
+    transform: translate(-13rem)
+}
+
+.quote-box::after {
+    content: close-quote;
+    position: absolute;
+    transform: translate(12rem);
 }
