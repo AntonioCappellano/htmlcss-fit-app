@@ -20,9 +20,13 @@
     background-image: linear-gradient(#FFF8BA);
 }
 
-.exercise-item:nth-child(odd) {
+.exercise-item:nth-child(3n+1) {
     border-left: solid;
     border-left-color: green;
     width: auto;
     background-image: linear-gradient(#F0FFF4);
+}
+
+.exercise-item:nth-child(even)::before {
+    content: "⚡";
 }
